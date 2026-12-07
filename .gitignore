@@ -1,0 +1,4 @@
+/config/database.local.php
+/vendor/
+.DS_Store
+Thumbs.db
