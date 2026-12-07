@@ -17,10 +17,10 @@ final class Database
             throw new RuntimeException('La configuración local de la base de datos debe devolver un arreglo.');
         }
 
-        $host = getenv('DB_HOST') ?: ($localConfig['host'] ?? 'sql213.infinityfree.com');
+        $host = getenv('DB_HOST') ?: ($localConfig['host'] ?? '127.0.0.1');
         $database = getenv('DB_NAME') ?: ($localConfig['database'] ?? 'dblibreria');
-        $username = getenv('DB_USER') ?: ($localConfig['username'] ?? 'if0_43631765');
-        $password = getenv('DB_PASS') ?: ($localConfig['password'] ?? '600816Sa');
+        $username = getenv('DB_USER') ?: ($localConfig['username'] ?? 'root');
+        $password = getenv('DB_PASS') ?: ($localConfig['password'] ?? '');
         $charset = 'utf8mb4';
 
         $dsn = "mysql:host={$host};dbname={$database};charset={$charset}";
